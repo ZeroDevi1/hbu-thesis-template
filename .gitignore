@@ -1,0 +1,15 @@
+.DS_Store
+/degree-thesis-latex/main.pdf
+/degree-thesis-typst/main.pdf
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.synctex.gz
+*.toc
+*.xdv
